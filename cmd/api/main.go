@@ -7,8 +7,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/example/crud-api/internal/database"
-	"github.com/example/crud-api/internal/handlers"
+	"github.com/shazee257/go-crud-api/internal/database"
+	"github.com/shazee257/go-crud-api/internal/handlers"
 	"github.com/gorilla/mux"
 )
 

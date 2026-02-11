@@ -1,4 +1,4 @@
-module github.com/example/crud-api
+module github.com/shazee257/go-crud-api
 
 go 1.22.2
 

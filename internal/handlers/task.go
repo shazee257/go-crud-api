@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/example/crud-api/internal/database"
-	"github.com/example/crud-api/internal/models"
+	"github.com/shazee257/go-crud-api/internal/database"
+	"github.com/shazee257/go-crud-api/internal/models"
 	"github.com/gorilla/mux"
 )
 
